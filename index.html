@@ -8,15 +8,19 @@
   <meta name="robots" content="noindex">
   <title>Ethan Khuu — Short-form video editor</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=email-1">
+  <script src="site.js?v=email-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="shell">
     <header class="top">
       <a class="brand" href="#main"><span class="mark" aria-hidden="true">EK</span> Ethan Khuu</a>
-      <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Email me <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="title">
@@ -24,7 +28,10 @@
           <p class="meta"><span class="dot"></span> Freelance video editor · UTC+7</p>
           <h1 id="title">Short-form<br>editing<span>.</span></h1>
           <p class="intro">Captioned talking-head clips and product motion for creators and brands.</p>
-          <a class="button" href="#work">Watch selected work <span aria-hidden="true">↓</span></a>
+          <div class="actions">
+            <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Email Ethan <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#work">Watch selected work <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
         <div class="hero-frames">
           <button class="preview hero-a" type="button" data-film="blocks" aria-label="Play Build in Blocks"><img src="media/blocks.jpg" alt="Matt Mullenweg speaking, with highlighted English captions"><span class="play" aria-hidden="true">▶</span></button>
@@ -63,15 +70,18 @@
           <p class="meta">English / Tiếng Việt · UTC+7</p>
         </div>
         <div class="brief" id="brief">
-          <h3>Message me on your hiring platform</h3>
-          <p>Open the application or profile that brought you here and send your brief through its inbox.</p>
-          <button class="button" type="button" id="copy">Copy brief template <span aria-hidden="true">↗</span></button>
+          <h3>Email a project brief</h3>
+          <div class="actions">
+            <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Write an email <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gikhuu18112004%40gmail.com&amp;su=Short-form%20video%20editing" target="_blank" rel="noopener noreferrer">Open in Gmail <span aria-hidden="true">↗</span></a>
+          </div>
+          <button class="text-button copy-brief" type="button" id="copy">Copy brief template</button>
           <p class="copy-status" id="copy-status" role="status"></p>
-          <textarea id="brief-template" rows="7" hidden aria-label="Brief template"></textarea>
+          <textarea id="brief-template" rows="6" readonly hidden aria-label="Brief template"></textarea>
         </div>
       </section>
     </main>
-    <footer><a class="brand" href="#main"><span class="mark" aria-hidden="true">EK</span> Ethan Khuu</a><a href="#contact">Contact</a><a href="credits.txt">Sources and licences</a></footer>
+    <footer><a class="brand" href="#main"><span class="mark" aria-hidden="true">EK</span> Ethan Khuu</a><a href="#contact">Contact options</a><a href="credits.txt">Sources and licences</a></footer>
   </div>
   <dialog id="player" aria-labelledby="film-title">
     <div class="dialog-head"><h2 id="film-title"></h2><form method="dialog"><button class="close" aria-label="Close video">✕</button></form></div>

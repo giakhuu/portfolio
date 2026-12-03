@@ -29,13 +29,14 @@ dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
 });
 
+const field = document.querySelector("#brief-template");
+const status = document.querySelector("#copy-status");
+
 const template = "Footage link and permission to use it:\nMain idea:\nStyle reference:\nCaption language:\nDeadline and format:";
 document.querySelector("#copy").addEventListener("click", async () => {
-  const field = document.querySelector("#brief-template");
-  const status = document.querySelector("#copy-status");
   try {
     await navigator.clipboard.writeText(template);
-    status.textContent = "Copied.";
+    status.textContent = "Brief copied. Paste it into your email.";
   } catch {
     field.value = template;
     field.hidden = false;
