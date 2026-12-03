@@ -1,0 +1,31 @@
+ETHAN KHUU
+Sources and licences for the independent editing studies
+
+BUILD IN BLOCKS
+“Matt Mullenweg: 2020 State of the Word,” published on WordPress.tv by blazestreaming.
+Source: https://wordpress.tv/2020/12/17/matt-mullenweg-2020-state-of-the-word/
+Excerpt: approximately 02:22.8–02:42.8 from the published talk.
+Original source and adapted clip: Creative Commons Attribution-ShareAlike 4.0 International.
+Licence: https://creativecommons.org/licenses/by-sa/4.0/
+Changes by Ethan Khuu: selected excerpt, adapted to vertical, added animated English captions and original diagram inserts, adjusted dialogue levels and added original sound cues.
+The comparison file is the continuous source excerpt transcoded for the web.
+
+FRAMEWELL
+Fictional product study. Original interface, typography layout, animation and synth score.
+Motion study by Ethan Khuu.
+
+BEFORE THE FIRST SIP
+Footage: cottonbro studio / https://www.pexels.com/video/a-person-pouring-coffee-into-a-cup-4794533/
+Footage: cottonbro studio / https://www.pexels.com/video/grinding-coffee-beans-on-a-coffee-bean-grinderr-machine-4795026/
+Footage: cottonbro studio / https://www.pexels.com/video/a-coffee-dripping-in-a-cup-from-the-coffee-maker-4796945/
+Footage: cottonbro studio / https://www.pexels.com/video/a-person-holding-a-cup-of-coffee-in-their-hand-4796953/
+Footage: cottonbro studio / https://www.pexels.com/video/a-person-is-holding-a-cup-of-coffee-on-a-counter-4796946/
+Pexels License: https://www.pexels.com/license/
+Music: Cipher — Kevin MacLeod (incompetech.com)
+CC BY4.0: https://creativecommons.org/licenses/by/4.0/
+Changes: excerpt cut, faded, level automated and mixed with effects.
+
+Coffee foley (CC0):
+petebuchwald — https://freesound.org/people/petebuchwald/sounds/494388/
+Rudmer_Rotteveel — https://freesound.org/people/Rudmer_Rotteveel/sounds/700352/
+qubodup — https://freesound.org/people/qubodup/sounds/188430/

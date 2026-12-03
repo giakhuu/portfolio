@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ethan Khuu edits short-form videos for creators and brands. View captioned talking-head edits, product motion and a starting clip package.">
+  <meta name="theme-color" content="#f3f0ea">
+  <meta name="robots" content="noindex">
+  <title>Ethan Khuu — Short-form video editor</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <header class="top">
+      <a class="brand" href="#main"><span class="mark" aria-hidden="true">EK</span> Ethan Khuu</a>
+      <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <p class="meta"><span class="dot"></span> Freelance video editor · UTC+7</p>
+          <h1 id="title">Short-form<br>editing<span>.</span></h1>
+          <p class="intro">Captioned talking-head clips and product motion for creators and brands.</p>
+          <a class="button" href="#work">Watch selected work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-frames">
+          <button class="preview hero-a" type="button" data-film="blocks" aria-label="Play Build in Blocks"><img src="media/blocks.jpg" alt="Matt Mullenweg speaking, with highlighted English captions"><span class="play" aria-hidden="true">▶</span></button>
+          <button class="preview hero-b" type="button" data-film="framewell" aria-label="Play Framewell"><img src="media/framewell.jpg" alt="Lilac and lime motion graphics for the Framewell concept"><span class="play" aria-hidden="true">▶</span></button>
+        </div>
+      </section>
+      <section class="work" id="work">
+        <div class="section-header"><h2>Selected work</h2><p class="meta">Three editing studies</p></div>
+        <div class="projects">
+          <article class="project">
+            <button class="preview still" type="button" data-film="blocks" aria-label="Play Build in Blocks"><img src="media/blocks.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button>
+            <div class="project-info"><p class="meta">Talking head · 20 sec</p><h3>Build in Blocks</h3><p>A conference excerpt cut for vertical viewing. Animated captions and original diagrams follow the speaker’s explanation.</p><button type="button" class="text-button" data-film="source">Watch the source excerpt <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article class="project">
+            <button class="preview still" type="button" data-film="framewell" aria-label="Play Framewell"><img src="media/framewell.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button>
+            <div class="project-info"><p class="meta">Product motion · 20 sec</p><h3>Framewell</h3><p>A fictional video review workspace. Layered cards, timed type and an original synth score show how feedback moves through a cut.</p></div>
+          </article>
+          <article class="project">
+            <button class="preview still" type="button" data-film="coffee" aria-label="Play Before the First Sip"><img src="media/coffee.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button>
+            <div class="project-info"><p class="meta">Product edit · 24 sec</p><h3>Before the First Sip</h3><p>From whole beans to the finished cup. Selected footage, close-up details, paced cuts and staggered titles.</p></div>
+          </article>
+        </div>
+      </section>
+      <section class="services" id="services">
+        <div><p class="meta">Pilot edit</p><h2>Start with one clip.</h2><p class="price">$5 <span>USD / basic clip</span></p><p class="service-text">One 15–30 second vertical MP4 from up to three minutes of your selected footage.</p></div>
+        <div class="included">
+          <h3>Included</h3>
+          <ul><li>Clean cuts, vertical reframing and dialogue levelling</li><li>English or Vietnamese captions in one language</li><li>One round of revisions and one 1080 × 1920 MP4</li></ul>
+          <p>Initial delivery target is 48–72 hours once the brief, files and payment are agreed. Motion design and longer footage are quoted separately.</p>
+        </div>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <h2 id="contact-title">Contact</h2>
+          <p>For Reels, Shorts and product motion, send a footage link, your deadline and a reference if you have one.</p>
+          <p class="meta">English / Tiếng Việt · UTC+7</p>
+        </div>
+        <div class="brief" id="brief">
+          <h3>Message me on your hiring platform</h3>
+          <p>Open the application or profile that brought you here and send your brief through its inbox.</p>
+          <button class="button" type="button" id="copy">Copy brief template <span aria-hidden="true">↗</span></button>
+          <p class="copy-status" id="copy-status" role="status"></p>
+          <textarea id="brief-template" rows="7" hidden aria-label="Brief template"></textarea>
+        </div>
+      </section>
+    </main>
+    <footer><a class="brand" href="#main"><span class="mark" aria-hidden="true">EK</span> Ethan Khuu</a><a href="#contact">Contact</a><a href="credits.txt">Sources and licences</a></footer>
+  </div>
+  <dialog id="player" aria-labelledby="film-title">
+    <div class="dialog-head"><h2 id="film-title"></h2><form method="dialog"><button class="close" aria-label="Close video">✕</button></form></div>
+    <video id="film-video" controls playsinline preload="metadata"></video>
+    <div class="dialog-foot"><p id="film-note"></p><a id="film-file" href="media/build-in-blocks.mp4">Open MP4</a></div>
+  </dialog>
+</body>
+</html>
+
