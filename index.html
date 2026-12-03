@@ -8,8 +8,8 @@
   <meta name="robots" content="noindex">
   <title>Ethan Khuu — Short-form video editor</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=email-1">
-  <script src="site.js?v=email-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=email-2">
+  <script src="site.js?v=email-2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +19,7 @@
       <nav aria-label="Main">
         <a href="#work">Work</a>
         <a href="#services">Services</a>
-        <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Email me <span aria-hidden="true">↗</span></a>
+        <a class="button email-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gikhuu18112004%40gmail.com&amp;su=Short-form%20video%20editing">Email me <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
     <main id="main">
@@ -29,9 +29,10 @@
           <h1 id="title">Short-form<br>editing<span>.</span></h1>
           <p class="intro">Captioned talking-head clips and product motion for creators and brands.</p>
           <div class="actions">
-            <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Email Ethan <span aria-hidden="true">↗</span></a>
+            <a class="button email-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gikhuu18112004%40gmail.com&amp;su=Short-form%20video%20editing">Email Ethan <span aria-hidden="true">↗</span></a>
             <a class="button button-outline" href="#work">Watch selected work <span aria-hidden="true">↓</span></a>
           </div>
+          <a class="email-options" href="#contact">Other email options</a>
         </div>
         <div class="hero-frames">
           <button class="preview hero-a" type="button" data-film="blocks" aria-label="Play Build in Blocks"><img src="media/blocks.jpg" alt="Matt Mullenweg speaking, with highlighted English captions"><span class="play" aria-hidden="true">▶</span></button>
@@ -72,12 +73,15 @@
         <div class="brief" id="brief">
           <h3>Email a project brief</h3>
           <div class="actions">
-            <a class="button email-button" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Write an email <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gikhuu18112004%40gmail.com&amp;su=Short-form%20video%20editing" target="_blank" rel="noopener noreferrer">Open in Gmail <span aria-hidden="true">↗</span></a>
+            <a class="button email-button" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gikhuu18112004%40gmail.com&amp;su=Short-form%20video%20editing">Open in Gmail <span aria-hidden="true">↗</span></a>
+            <button class="button button-outline" type="button" id="copy-email">Copy email address</button>
           </div>
-          <button class="text-button copy-brief" type="button" id="copy">Copy brief template</button>
+          <div class="actions contact-secondary">
+            <a class="text-button" id="email-app" href="mailto:gikhuu18112004@gmail.com?subject=Short-form%20video%20editing">Use your email app</a>
+            <button class="text-button" type="button" id="copy">Copy brief template</button>
+          </div>
           <p class="copy-status" id="copy-status" role="status"></p>
-          <textarea id="brief-template" rows="6" readonly hidden aria-label="Brief template"></textarea>
+          <textarea id="brief-template" rows="6" readonly hidden aria-label="Text to copy"></textarea>
         </div>
       </section>
     </main>

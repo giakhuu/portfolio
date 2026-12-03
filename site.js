@@ -32,17 +32,26 @@ dialog.addEventListener("click", (event) => {
 const field = document.querySelector("#brief-template");
 const status = document.querySelector("#copy-status");
 
-const template = "Footage link and permission to use it:\nMain idea:\nStyle reference:\nCaption language:\nDeadline and format:";
-document.querySelector("#copy").addEventListener("click", async () => {
+async function copyContactText(value, confirmation) {
   try {
-    await navigator.clipboard.writeText(template);
-    status.textContent = "Brief copied. Paste it into your email.";
+    await navigator.clipboard.writeText(value);
+    field.hidden = true;
+    status.textContent = confirmation;
   } catch {
-    field.value = template;
+    field.value = value;
     field.hidden = false;
     field.focus();
     field.select();
-    status.textContent = "The template is selected. Copy it with your keyboard.";
+    status.textContent = "The text is selected and ready to copy.";
   }
+}
+
+const template = "Footage link and permission to use it:\nMain idea:\nStyle reference:\nCaption language:\nDeadline and format:";
+document.querySelector("#copy").addEventListener("click", () => {
+  copyContactText(template, "Brief copied. Paste it into your email.");
+});
+document.querySelector("#copy-email")?.addEventListener("click", () => {
+  const address = document.querySelector("#email-app").pathname;
+  copyContactText(address, "Email address copied.");
 });
 

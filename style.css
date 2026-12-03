@@ -40,6 +40,8 @@ h1 span { color: var(--violet); }
 .email-button { color: white; background: var(--violet); border-color: var(--violet); }
 .email-button:hover { background: #5033a2; border-color: #5033a2; }
 nav .email-button { min-height: 44px; gap: 10px; }
+.email-options { display: inline-block; margin-top: 12px; color: var(--muted); font-size: .9rem; }
+.email-options:hover { color: var(--violet); }
 .button-outline { color: var(--ink); background: transparent; }
 .button-outline:hover { color: white; }
 .hero-frames { position: relative; min-height: 420px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(10px,1.5vw,24px); padding: 18px 14px; background: #e8e1f3; border-radius: 12px; }
@@ -74,7 +76,7 @@ h2 { margin-bottom: 0; font-size: clamp(2rem,4.2vw,4.15rem); letter-spacing: -.0
 .contact .meta { margin-top: 18px; }
 .brief { align-self: center; }
 .brief h3 { margin-bottom: 14px; font-size: 1.3rem; }
-.copy-brief { margin-top: 10px; }
+.contact-secondary { margin-top: 10px; column-gap: 18px; }
 .copy-status { font-size: .86rem; margin: 9px 0 0; min-height: 1.4em; }
 .copy-status:empty { display: none; }
 textarea { width: 100%; padding: 12px; margin-top: 8px; }
